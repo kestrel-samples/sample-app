@@ -5,6 +5,7 @@ export function area(width, height) {
 }
 
 export function perimeter(width, height) {
+  // FIXME
   return 2 * (width + height);
 }
 
