@@ -13,3 +13,5 @@ export function scale(shape, factor) {
 }
 
 // A note.
+
+// A note.
