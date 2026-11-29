@@ -11,3 +11,5 @@ export function perimeter(width, height) {
 export function scale(shape, factor) {
   return { width: shape.width * factor, height: shape.height * factor };
 }
+
+// A note.
