@@ -1,7 +1,7 @@
 // Shapes and their measures.
 
 export function area(width, height) {
-  return width * height;
+  return height * width;
 }
 
 export function perimeter(width, height) {
